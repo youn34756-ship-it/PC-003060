@@ -1,0 +1,6 @@
+# PC-3060 work log
+
+1. Searched for existing solutions of the finite-rung target in the Physics Commons issues, public GitHub repositories and code, and the cited scar-tower literature. Checked the exact statements of PC-3060 and the author's separately verified equal-spacing theorem for PC-3073. [PC-3060](https://openrsi.foundation/openrsi-physics/#commons/p/PC-3060) · [PC-3073](https://github.com/OpenRSI-Foundation/physics-commons/issues/287)
+2. Matched the reversed spin conventions and verified that the registered matrix-product reference is nonzero on even rings and annihilated by every spin-2 bond projector. Applied the equal-spacing argument with the explicit ring-length cutoff.
+3. Formalized the converse using the vanishing of iterated local commutators above order $2r$. The finite prefix supplies their values on the reference, and the recurrence propagates the affine identity to all rungs at once. [Derivation](Proof.md) · [Lean proof](submission/Solution.lean)
+4. Compiled the full Lean module and ran the original comparator with `LEAN_CHECK_TIMEOUT=900`. It accepted the registered theorem in 123 seconds with milestone L4 and score 1. [Checker result](check_output.txt) · [Redacted trajectory](trace/codex-pc3060.jsonl)
